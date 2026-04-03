@@ -98,6 +98,10 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 });
 
 /* ── MODAL DATA ─────────────────────────────────────────── */
+const _img = (folder, name) =>
+  `design/${encodeURIComponent(folder)}/${encodeURIComponent(name)}`;
+const _DIV = 'Division eSports';
+const _TAN = 'Tantalum';
 const works = [
   {
     cat: 'eSports Платформа',
@@ -105,8 +109,25 @@ const works = [
     desc: 'Платформа для проведения онлайн-турниров по киберспорту. Система динамических призовых фондов — чем больше команд, тем выше награда. Регистрация команд, расписание матчей, результаты и интеграция с Discord и Twitch.',
     meta: [{ k:'Тип',v:'Платформа + Лендинг'}],
     imgs: [
-      'design/Division%20eSports/Screenshot 2026-03-30 at 21.52.59.png',
-      'design/Division%20eSports/Frame%20172.jpg'
+      _img(_DIV, 'Frame 139.png'),
+      _img(_DIV, 'Frame 149.jpg'),
+      _img(_DIV, 'Frame 172.jpg'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.52.53.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.52.59.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.53.06.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.53.17.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.53.23.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.53.34.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.53.53.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.54.02.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.54.08.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.54.18.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.54.30.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.56.39.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.56.49.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.57.03.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.57.21.png'),
+      _img(_DIV, 'Screenshot 2026-03-30 at 21.57.26.png')
     ]
   },
   {
@@ -115,7 +136,7 @@ const works = [
     desc: 'Редизайн сайта для МГТУ им. Н.Э. Баумана. Обновлённая навигация, современный светлый UI, удобный раздел для абитуриентов с информацией о поступлении, специальностях и студенческой жизни.',
     meta: [{ k:'Тип',v:'Корпоративный'}],
     imgs: [
-      'design/SGN-Redesign.png',
+      'design/SGN-Redesign.png'
     ]
   },
   {
@@ -123,7 +144,9 @@ const works = [
     title: 'SellShine',
     desc: 'Лендинг для платформы, которая соединяет селлеров Wildberries с блогерами. Тёмная тема с убедительной подачей ключевых метрик: 80% продавцов отмечают рост продаж, 60% экономят время на поиске блогеров. Включает блок тарифов и форму заявки.',
     meta: [{ k:'Тип',v:'SaaS Лендинг'}],
-    imgs: []
+    imgs: [
+      'design/SellShine.png'
+    ]
   },
   {
     cat: 'Лендинг',
@@ -131,7 +154,7 @@ const works = [
     desc: 'Сайт для разработчиков по подготовке к собеседованиям. Яркая тёмная тема с оранжевыми акцентами, чёткая структура: преимущества, как это работает, тарифы и FAQ.',
     meta: [{ k:'Тип',v:'Лендинг'}],
     imgs: [
-      'design/WhyCode.png',
+      'design/WhyCode.png'
     ]
   },
   {
@@ -140,8 +163,19 @@ const works = [
     desc: 'Дашборд для управления серверами: мониторинг статуса Docker-контейнеров, push-уведомления о сбоях, быстрый доступ к Repository, Grafana и Sentry. Тёмный интерфейс с минималистичным UX — всё самое важное на одном экране.',
     meta: [{ k:'Тип',v:'Веб-приложение'}],
     imgs: [
-      'design/Tantalum/Screenshot%202026-03-30%20at%2021.49.51.png',
-      'design/Tantalum/Screenshot%202026-03-30%20at%2021.50.09.png'
+      _img(_TAN, 'Screenshot 2026-03-30 at 21.48.53.png'),
+      _img(_TAN, 'Screenshot 2026-03-30 at 21.49.10.png'),
+      _img(_TAN, 'Screenshot 2026-03-30 at 21.49.18.png'),
+      _img(_TAN, 'Screenshot 2026-03-30 at 21.49.37.png'),
+      _img(_TAN, 'Screenshot 2026-03-30 at 21.49.51.png'),
+      _img(_TAN, 'Screenshot 2026-03-30 at 21.49.59.png'),
+      _img(_TAN, 'Screenshot 2026-03-30 at 21.50.09.png'),
+      _img(_TAN, 'Screenshot 2026-03-30 at 21.50.19.png'),
+      _img(_TAN, 'Screenshot 2026-03-30 at 21.50.27.png'),
+      _img(_TAN, 'Screenshot 2026-03-30 at 21.50.36.png'),
+      _img(_TAN, 'Screenshot 2026-03-30 at 21.50.42.png'),
+      _img(_TAN, 'Screenshot 2026-03-30 at 21.50.48.png'),
+      _img(_TAN, 'Screenshot 2026-03-30 at 21.50.57.png')
     ]
   }
 ];
